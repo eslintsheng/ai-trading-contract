@@ -132,3 +132,4 @@ src/
 ## 📄 License
 
 ISC
+# ai-trading-contract
